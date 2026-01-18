@@ -1,0 +1,71 @@
+\documentclass[
+    a4paper,
+    11pt,
+    fromemail,
+    foldmarks=false,
+    ]{scrlttr2}
+
+\usepackage[
+  a4paper,
+]{geometry}
+\usepackage{lipsum}
+
+\LoadLetterOption{SN} % Swiss Norm
+
+\usepackage[ngerman, provide=*]{babel}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\usepackage{siunitx}
+\sisetup{
+    locale=DE,
+}
+
+\usepackage{graphicx}
+
+% \setlength{\parskip}{0.5em}
+
+
+\setkomavar{fromname}{Lukas Widmer}
+\setkomavar{fromaddress}{%
+    Addresse\\
+    Postleizahl, Ort\\
+    SWITZERLAND
+}
+\setkomavar{fromphone}{XXX XXX XX XX}
+\setkomavar{fromemail}{email}
+
+\setkomavar{signature}{%
+    % \includegraphics[height=1.5cm]{signiture.png}
+    \\Lukas Widmer
+}
+
+\setkomavar{date}{\today}
+
+\setkomavar{subject}{Bewerbung für eine Irgenwas}
+
+\begin{document}
+
+\begin{letter}{%
+    Prof. Name \\
+    Addresse\\
+    Postleizahl, Ort\\
+    SWITZERLAND
+}
+
+\opening{Sehr geehrter Prof. Name,}
+
+\lipsum[1][1-3]
+
+\lipsum[2][1-5]
+
+\lipsum[3][1-15]
+
+\lipsum[4][1-2]
+
+\closing{Mit freundlichen Grüssen}
+
+\end{letter}
+
+\end{document}
